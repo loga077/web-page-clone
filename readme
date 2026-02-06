@@ -21,7 +21,7 @@ The assignment involved cloning an existing homepage layout and then redesigning
 - **React (Vite)**
 - **TypeScript (TSX)**
 - **Tailwind CSS**
-- Deployed using **Vercel / Netlify**
+- Deployed using **Vercel**
 
 ---
 
@@ -57,7 +57,7 @@ The website is fully responsive and optimized for:
 
 ## 📦 Deliverables
 
-- **Live Website:** (link added in submission)
+- **Live Website:** (https://web-page-clone-five.vercel.app/)
 - **GitHub Repository:** This repository
 - **Video Walkthrough:** Loom link shared in submission
 
