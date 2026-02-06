@@ -1,0 +1,74 @@
+# Grow My Therapy – Homepage Clone & Redesign
+
+This project is part of the **Stage 2 Practical Assignment** for the Front-End Developer Internship at **Grow My Therapy**.
+
+The assignment involved cloning an existing homepage layout and then redesigning it using a new theme, images, and copy based on an imaginary therapist profile.
+
+---
+
+## 🔹 Project Overview
+
+- Cloned the homepage layout of the **Lilac Squarespace template**
+- Redesigned the site using **Dr. Maya Reynolds’ profile** as the single source of truth
+- Replaced all colors, fonts, images, and copy
+- Added a custom **“Our Office”** section
+- Ensured full responsiveness across desktop, tablet, and mobile
+
+---
+
+## 🛠️ Tech Stack
+
+- **React (Vite)**
+- **TypeScript (TSX)**
+- **Tailwind CSS**
+- Deployed using **Vercel / Netlify**
+
+---
+
+## 🎯 Assignment Objectives Covered
+
+### Part 1: Homepage Clone
+- Replicated layout, spacing, structure, and hierarchy
+- Maintained responsive behavior
+- Ensured consistent typography and spacing
+
+### Part 2: Redesign & Copywriting
+- New color palette and typography
+- All copy rewritten based on Dr. Maya Reynolds’ profile
+- SEO-optimized headings and content
+- Three services selected and described from the profile
+- Images replaced to match the new theme and message
+
+### Part 3: Custom Section
+- Added a new **“Our Office”** section
+- Included supportive copy and relevant imagery
+- Integrated seamlessly with the overall design
+
+---
+
+## 📱 Responsiveness
+
+The website is fully responsive and optimized for:
+- Desktop
+- Tablet
+- Mobile devices
+
+---
+
+## 📦 Deliverables
+
+- **Live Website:** (link added in submission)
+- **GitHub Repository:** This repository
+- **Video Walkthrough:** Loom link shared in submission
+
+---
+
+## 🧠 Notes
+
+- AI tools were used selectively for assistance and refinement
+- Final design, copy, and decisions were manually reviewed and refined
+- Focus was placed on clarity, calm design, and client trust
+
+---
+
+Thank you for reviewing this project.
